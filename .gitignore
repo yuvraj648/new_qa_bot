@@ -1,0 +1,6 @@
+#cSpell:ignore venv,pycache
+.env
+venv
+/nodes/
+**/*__pycache__/
+**/*DS_Store
